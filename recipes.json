@@ -2001,5 +2001,39 @@
     ],
     "source": "https://www.rohlik.cz/chef/56-veprovy-karbanatek-se-syrem-feta",
     "image": "images/veprovy-karbanatek-se-syrem-feta-roman-vanek.jpg"
+  },
+  {
+    "id": "veprove-a-la-falesny-stroganoff",
+    "name": "Vepřové á la falešný Stroganoff",
+    "category": "papinak",
+    "emoji": "🍖",
+    "desc": "Nudličky vepřové plece z papiňáku s žampiony ve smetanovo-rajčatové omáčce s koprem.",
+    "time": "60 min",
+    "servings": "4 porce",
+    "ingredients": [
+      "450 g vepřové plece vcelku",
+      "200 g žampionů (cca 9 menších kusů)",
+      "180 g cibule (cca 2 menší cibule)",
+      "200 ml bílého vína",
+      "150 ml smetany na vaření (10 %)",
+      "50 ml vývaru nebo vody",
+      "2 lžíce rajčatového protlaku (cca 40 g)",
+      "2 lžíce nasekaného kopru (cca 10 g, čerstvého nebo mraženého)",
+      "40 g másla (2 plátky po cca 20 g)",
+      "1 lžička oleje",
+      "sůl podle chuti (cca 6–8 g)",
+      "mletý černý pepř podle chuti (cca 1/2 lžičky)"
+    ],
+    "steps": [
+      "Maso opláchni, osuš, nakrájej přes vlákna na plátky, lehce naklepej a nakrájej na nudličky. Jednu cibuli nakrájej nadrobno, druhou na půlměsíčky. Žampiony očisti a rozkrájej na čtvrtiny.",
+      "V tlakovém hrnci rozehřej jeden plátek másla s olejem. Maso zprudka opeč, přidej cibuli nakrájenou nadrobno a krátce orestuj.",
+      "Mírně osol, opepři, podlij vínem, promíchej a hrnec uzavři. Od dosažení tlaku dus na mírném plameni 20 minut.",
+      "Na druhém plátku másla orestuj žampiony s cibulí na půlměsíčky, nech zezlátnout, podlij vývarem a asi 10 minut dus. Odstav.",
+      "Hrnec nech vychladnout, otevři a k měkkému masu přidej žampiony s cibulí.",
+      "Vmíchej smetanu, protlak a kopr a bez poklice ještě asi 5 minut provař. Řídkou omáčku krátce povař, příliš hustou zřeď trochou smetany.",
+      "Podávej s hranolky, vařenými nebo pečenými bramborami, rýží, kuskusem nebo tarhoní."
+    ],
+    "source": "https://www.toprecepty.cz/recept/41997-veprove-a-la-falesny-stroganoff/",
+    "image": "images/veprove-a-la-falesny-stroganoff.jpg"
   }
 ]

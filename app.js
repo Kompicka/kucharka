@@ -327,13 +327,23 @@ searchInput.addEventListener("input", render);
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
-fetch(DATA_FILE + "?v=" + Date.now())
-  .then((res) => res.json())
-  .then((data) => {
-    RECIPES = data;
-    render();
-  })
-  .catch(() => {
-    emptyMsg.textContent = "Recepty se nepodařilo načíst. 😕";
-    emptyMsg.hidden = false;
-  });
+function loadRecipes() {
+  fetch(DATA_FILE + "?v=" + Date.now())
+    .then((res) => res.json())
+    .then((data) => {
+      RECIPES = data;
+      render();
+    })
+    .catch(() => {
+      if (RECIPES.length) return; // při obnovení necháme už načtené recepty
+      emptyMsg.textContent = "Recepty se nepodařilo načíst. 😕";
+      emptyMsg.hidden = false;
+    });
+}
+
+// mobilní aplikace zůstává otevřená na pozadí — po návratu načti nové recepty
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible") loadRecipes();
+});
+
+loadRecipes();
