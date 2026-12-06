@@ -2035,5 +2035,36 @@
     ],
     "source": "https://www.toprecepty.cz/recept/41997-veprove-a-la-falesny-stroganoff/",
     "image": "images/veprove-a-la-falesny-stroganoff.jpg"
+  },
+  {
+    "id": "bila-fazolova-polevka",
+    "name": "Bílá fazolová polévka",
+    "category": "polevky",
+    "emoji": "🥣",
+    "desc": "Vydatná polévka z bílých fazolí s ostravskou klobásou, zakysanou smetanou a majoránkou.",
+    "time": "85 min",
+    "servings": "5 porcí",
+    "ingredients": [
+      "250 g malých bílých fazolí",
+      "200 g zakysané smetany",
+      "2 lžíce hladké mouky",
+      "2 nožky ostravské klobásy",
+      "1 cibule",
+      "olej",
+      "mletá paprika",
+      "majoránka",
+      "sůl",
+      "1,5 l vody"
+    ],
+    "steps": [
+      "Fazole den předem namoč do vody.",
+      "V čerstvé vodě fazole uvař domákka a teprve potom osol.",
+      "Cibuli oloupej, nakrájej nadrobno a orestuj na oleji. Zaprášej moukou a usmaž světlou jíšku. Přidej papriku, promíchej a hotovou jíškou zahusti uvařené fazole.",
+      "Klobásku nakrájej a přidej do polévky. Vař pozvolna 15–20 minut.",
+      "Do vroucí polévky vmíchej zakysanou smetanu a přidej rozemnutou majoránku. Podle chuti dosol.",
+      "Polévku podávej třeba s čerstvým chlebem."
+    ],
+    "source": "https://www.toprecepty.cz/recept/11105-bila-fazolova-polevka/",
+    "image": "images/bila-fazolova-polevka.jpg"
   }
 ]
